@@ -146,4 +146,8 @@ The animated face reacts in real time:
 
 **MHR-X** — built this from scratch on a laptop, just curiosity and code.
 
+🎬 **See HERO ZAN in action:**
+
+https://github.com/MHR-X/hero-zan/raw/main/lv_0_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A0%D9%A5%D9%A1%D9%A8%D9%A1%D9%A5%D9%A1%D9%A2%D9%A5%D9%A3.mp4
+
 ⭐ Star it if you found it useful!
